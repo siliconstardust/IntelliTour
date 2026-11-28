@@ -57,3 +57,33 @@ It is classical algorithms (similarity, greedy selection, local search), not a l
 * The seeded events are labelled sample data and shown as such in the calendar. Replace them with real rows in the `events` table.
 * No login yet. Saved places and itineraries are stored in the browser only.
 * Tests: `cd backend && pytest`. Tested on SQLite; the MySQL setup above was not run here.
+
+
+
+## 📸 Project Screenshots
+
+### 1. Homepage – Hero Section
+Explore IntelliTour's visually engaging landing page.
+
+![Homepage Hero](assets/homepage-hero.png)
+
+### 2. Homepage – Explore More
+Discover destinations and experiences through an engaging interface.
+
+![Homepage Banner](assets/homepage-banner.png)
+
+### 3. Explore Destinations
+Browse destinations by categories such as Mountains, Beaches, Heritage, Nature and Spiritual.
+
+![Destinations](assets/destinations.png)
+
+### 4. Interactive Destination Map
+Explore tourist destinations across India using an interactive map with location markers and list views.
+
+![Destination Map](assets/destination-map.png)
+
+### 5. AI-Powered Trip Planner
+Enter your starting city, destination, travel dates, budget, number of travellers and interests to generate a personalized itinerary.
+
+![AI Trip Planner](assets/ai-trip-planner.png)
+
